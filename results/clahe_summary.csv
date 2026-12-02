@@ -1,0 +1,4 @@
+label,dim,frames,raw_pct,clahe_pct
+clip_dim1.0,1.0,1684,59.5,61.1
+clip_dim0.3,0.3,1684,40.5,52.9
+clip_dim0.15,0.15,1684,9.6,9.7
